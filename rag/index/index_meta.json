@@ -1,0 +1,13 @@
+{
+ "embed_model": "legal-embed-v1",
+ "dim": 1024,
+ "chunks": 5961,
+ "files": 573,
+ "built_at": "2026-12-01 20:17:15",
+ "layers": {
+  "wiki": 5958,
+  "private": 0,
+  "sources": 2,
+  "warnings": 1
+ }
+}

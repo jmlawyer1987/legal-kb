@@ -1,0 +1,22 @@
+# 运行日志与缓存
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 模型权重与微调产物（体积巨大，不随仓库分发）
+models/
+adapters/
+
+# 原始扫描件/PDF（保留在本地，不入库）
+corpus/raw/
+
+# 临时文件
+*.tmp
+*.bak
+# 本地私有配置（模型地址等，仅存用户目录，不入库）
+.legal-kb/
+config.json
+# 本地私有配置（模型地址等，仅存用户目录，不入库）
+.legal-kb/
+config.json

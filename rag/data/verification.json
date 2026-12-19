@@ -1,0 +1,589 @@
+{
+ "中华人民共和国民法典": {
+  "found": true,
+  "matched_name": "民法典（分编）",
+  "paths": [
+   "民法典/人格权编.md",
+   "民法典/侵权责任编.md",
+   "民法典/合同编.md",
+   "民法典/婚姻家庭编.md",
+   "民法典/总则.md",
+   "民法典/物权编.md",
+   "民法典/继承编.md",
+   "民法典/附则.md"
+  ],
+  "total_articles": 1260,
+  "article_count": 1260,
+  "citations": 1834,
+  "valid": 520,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国公司法": {
+  "found": true,
+  "matched_name": "公司法",
+  "paths": [
+   "民法商法/公司法(2023-12-29).md"
+  ],
+  "total_articles": 266,
+  "article_count": 266,
+  "citations": 493,
+  "valid": 145,
+  "invalid": 1,
+  "invalid_list": [
+   332
+  ]
+ },
+ "中华人民共和国企业破产法": {
+  "found": true,
+  "matched_name": "企业破产法",
+  "paths": [
+   "民法商法/企业破产法(2006-08-27).md"
+  ],
+  "total_articles": 136,
+  "article_count": 136,
+  "citations": 334,
+  "valid": 104,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国刑法": {
+  "found": true,
+  "matched_name": "刑法",
+  "paths": [
+   "刑法/刑法(2023-12-29).md"
+  ],
+  "total_articles": 452,
+  "article_count": 452,
+  "citations": 254,
+  "valid": 96,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国民事诉讼法": {
+  "found": true,
+  "matched_name": "民事诉讼法",
+  "paths": [
+   "诉讼与非诉讼程序法/民事诉讼法(2023-09-01).md"
+  ],
+  "total_articles": 306,
+  "article_count": 306,
+  "citations": 250,
+  "valid": 98,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "担保制度解释": {
+  "found": true,
+  "matched_name": "最高人民法院关于适用《民法典》有关担保制度的解释",
+  "paths": [
+   "司法解释/最高人民法院关于适用《民法典》有关担保制度的解释(2020-12-31).md"
+  ],
+  "total_articles": 71,
+  "article_count": 71,
+  "citations": 226,
+  "valid": 48,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国仲裁法": {
+  "found": true,
+  "matched_name": "仲裁法",
+  "paths": [
+   "诉讼与非诉讼程序法/仲裁法(2025-09-12).md"
+  ],
+  "total_articles": 96,
+  "article_count": 96,
+  "citations": 157,
+  "valid": 54,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国劳动合同法": {
+  "found": true,
+  "matched_name": "劳动合同法",
+  "paths": [
+   "社会法/劳动合同法(2012-12-28).md"
+  ],
+  "total_articles": 98,
+  "article_count": 98,
+  "citations": 142,
+  "valid": 51,
+  "invalid": 1,
+  "invalid_list": [
+   113
+  ]
+ },
+ "中华人民共和国证券法": {
+  "found": true,
+  "matched_name": "证券法",
+  "paths": [
+   "民法商法/证券法(2019-12-28).md"
+  ],
+  "total_articles": 226,
+  "article_count": 226,
+  "citations": 139,
+  "valid": 59,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "民诉法解释": {
+  "found": true,
+  "matched_name": "最高人民法院关于适用《民事诉讼法》的解释",
+  "paths": [
+   "司法解释/最高人民法院关于适用《民事诉讼法》的解释(2022-04-01).md"
+  ],
+  "total_articles": 550,
+  "article_count": 550,
+  "citations": 135,
+  "valid": 76,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "九民纪要": {
+  "found": false,
+  "reason": "未在法规库中匹配到"
+ },
+ "中华人民共和国个人信息保护法": {
+  "found": true,
+  "matched_name": "个人信息保护法",
+  "paths": [
+   "行政法/个人信息保护法(2021-08-20).md"
+  ],
+  "total_articles": 74,
+  "article_count": 74,
+  "citations": 83,
+  "valid": 27,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国数据安全法": {
+  "found": true,
+  "matched_name": "数据安全法",
+  "paths": [
+   "行政法/数据安全法(2021-06-10).md"
+  ],
+  "total_articles": 55,
+  "article_count": 55,
+  "citations": 71,
+  "valid": 14,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "建工解释": {
+  "found": true,
+  "matched_name": "最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释（一）",
+  "paths": [
+   "司法解释/最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释（一）(2020-12-29).md"
+  ],
+  "total_articles": 45,
+  "article_count": 45,
+  "citations": 67,
+  "valid": 20,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国税收征收管理法": {
+  "found": true,
+  "matched_name": "税收征收管理法",
+  "paths": [
+   "经济法/税收征收管理法(2015-04-24).md"
+  ],
+  "total_articles": 94,
+  "article_count": 94,
+  "citations": 61,
+  "valid": 21,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "个保法": {
+  "found": true,
+  "matched_name": "个人信息保护法",
+  "paths": [
+   "行政法/个人信息保护法(2021-08-20).md"
+  ],
+  "total_articles": 74,
+  "article_count": 74,
+  "citations": 56,
+  "valid": 24,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "建工司法解释": {
+  "found": true,
+  "matched_name": "最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释（一）",
+  "paths": [
+   "司法解释/最高人民法院关于审理建设工程施工合同纠纷案件适用法律问题的解释（一）(2020-12-29).md"
+  ],
+  "total_articles": 45,
+  "article_count": 45,
+  "citations": 54,
+  "valid": 33,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "票据法": {
+  "found": true,
+  "matched_name": "票据法",
+  "paths": [
+   "民法商法/票据法(2004-08-28).md"
+  ],
+  "total_articles": 110,
+  "article_count": 110,
+  "citations": 52,
+  "valid": 28,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国企业所得税法": {
+  "found": true,
+  "matched_name": "企业所得税法",
+  "paths": [
+   "经济法/企业所得税法(2018-12-29).md"
+  ],
+  "total_articles": 60,
+  "article_count": 60,
+  "citations": 48,
+  "valid": 19,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国行政诉讼法": {
+  "found": true,
+  "matched_name": "行政诉讼法",
+  "paths": [
+   "诉讼与非诉讼程序法/行政诉讼法(2017-06-27).md"
+  ],
+  "total_articles": 103,
+  "article_count": 103,
+  "citations": 47,
+  "valid": 17,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "公司法解释三": {
+  "found": true,
+  "matched_name": "最高人民法院关于适用《公司法》若干问题的规定（三）",
+  "paths": [
+   "司法解释/最高人民法院关于适用《公司法》若干问题的规定（三）(2020-12-29).md"
+  ],
+  "total_articles": 28,
+  "article_count": 28,
+  "citations": 42,
+  "valid": 14,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "反不正当竞争法": {
+  "found": true,
+  "matched_name": "反不正当竞争法",
+  "paths": [
+   "经济法/反不正当竞争法(2025-06-27).md"
+  ],
+  "total_articles": 41,
+  "article_count": 41,
+  "citations": 40,
+  "valid": 13,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国合同法": {
+  "found": true,
+  "matched_name": "合同法",
+  "paths": [
+   "民法商法/合同法(1999-03-15).md"
+  ],
+  "total_articles": 428,
+  "article_count": 428,
+  "citations": 40,
+  "valid": 21,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "破产法解释二": {
+  "found": true,
+  "matched_name": "最高人民法院关于适用《企业破产法》若干问题的规定（二）",
+  "paths": [
+   "司法解释/最高人民法院关于适用《企业破产法》若干问题的规定（二）(2020-12-29).md"
+  ],
+  "total_articles": 48,
+  "article_count": 48,
+  "citations": 40,
+  "valid": 23,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "变更追加规定": {
+  "found": true,
+  "matched_name": "最高人民法院关于民事执行中变更、追加当事人若干问题的规定",
+  "paths": [
+   "司法解释/最高人民法院关于民事执行中变更、追加当事人若干问题的规定(2020-12-29).md"
+  ],
+  "total_articles": 35,
+  "article_count": 35,
+  "citations": 33,
+  "valid": 10,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "仲裁裁决执行规定": {
+  "found": true,
+  "matched_name": "最高人民法院关于人民法院办理仲裁裁决执行案件若干问题的规定",
+  "paths": [
+   "司法解释/最高人民法院关于人民法院办理仲裁裁决执行案件若干问题的规定(2018-02-22).md"
+  ],
+  "total_articles": 24,
+  "article_count": 24,
+  "citations": 33,
+  "valid": 10,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "保险法": {
+  "found": true,
+  "matched_name": "保险法",
+  "paths": [
+   "民法商法/保险法(2015-04-24).md"
+  ],
+  "total_articles": 185,
+  "article_count": 185,
+  "citations": 33,
+  "valid": 13,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国商标法": {
+  "found": true,
+  "matched_name": "商标法",
+  "paths": [
+   "民法商法/商标法(2026-06-26).md"
+  ],
+  "total_articles": 87,
+  "article_count": 87,
+  "citations": 32,
+  "valid": 20,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "海商法": {
+  "found": true,
+  "matched_name": "海商法",
+  "paths": [
+   "民法商法/海商法(2025-10-28).md"
+  ],
+  "total_articles": 310,
+  "article_count": 310,
+  "citations": 32,
+  "valid": 24,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国网络安全法": {
+  "found": true,
+  "matched_name": "网络安全法",
+  "paths": [
+   "行政法/网络安全法(2025-10-28).md"
+  ],
+  "total_articles": 81,
+  "article_count": 81,
+  "citations": 30,
+  "valid": 12,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国建筑法": {
+  "found": true,
+  "matched_name": "建筑法",
+  "paths": [
+   "经济法/建筑法(2019-04-23).md"
+  ],
+  "total_articles": 85,
+  "article_count": 85,
+  "citations": 30,
+  "valid": 15,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "民事证据规定": {
+  "found": true,
+  "matched_name": "最高人民法院关于民事诉讼证据的若干规定",
+  "paths": [
+   "司法解释/最高人民法院关于民事诉讼证据的若干规定(2019-12-25).md"
+  ],
+  "total_articles": 100,
+  "article_count": 100,
+  "citations": 29,
+  "valid": 16,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "证据规定": {
+  "found": true,
+  "matched_name": "最高人民法院关于民事诉讼证据的若干规定",
+  "paths": [
+   "司法解释/最高人民法院关于民事诉讼证据的若干规定(2019-12-25).md"
+  ],
+  "total_articles": 100,
+  "article_count": 100,
+  "citations": 28,
+  "valid": 18,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "国家赔偿法": {
+  "found": true,
+  "matched_name": "国家赔偿法",
+  "paths": [
+   "宪法相关法/国家赔偿法(2012-10-26).md"
+  ],
+  "total_articles": 42,
+  "article_count": 42,
+  "citations": 27,
+  "valid": 14,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "建设工程质量管理条例": {
+  "found": true,
+  "matched_name": "建设工程质量管理条例",
+  "paths": [
+   "行政法规/建设工程质量管理条例(2019-04-23).md"
+  ],
+  "total_articles": 82,
+  "article_count": 82,
+  "citations": 26,
+  "valid": 11,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国城市房地产管理法": {
+  "found": true,
+  "matched_name": "城市房地产管理法",
+  "paths": [
+   "行政法/城市房地产管理法(2019-08-26).md"
+  ],
+  "total_articles": 73,
+  "article_count": 73,
+  "citations": 24,
+  "valid": 9,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "民法典婚姻家庭编解释": {
+  "found": true,
+  "matched_name": "最高人民法院关于适用《民法典》婚姻家庭编的解释（一）",
+  "paths": [
+   "司法解释/最高人民法院关于适用《民法典》婚姻家庭编的解释（一）(2020-12-29).md"
+  ],
+  "total_articles": 91,
+  "article_count": 91,
+  "citations": 24,
+  "valid": 15,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国著作权法": {
+  "found": true,
+  "matched_name": "著作权法",
+  "paths": [
+   "民法商法/著作权法(2020-11-11).md"
+  ],
+  "total_articles": 67,
+  "article_count": 67,
+  "citations": 24,
+  "valid": 10,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "公司法解释": {
+  "found": true,
+  "matched_name": "最高人民法院关于适用《公司法》若干问题的规定（三）",
+  "paths": [
+   "司法解释/最高人民法院关于适用《公司法》若干问题的规定（三）(2020-12-29).md"
+  ],
+  "total_articles": 28,
+  "article_count": 28,
+  "citations": 23,
+  "valid": 8,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国物权法": {
+  "found": true,
+  "matched_name": "物权法",
+  "paths": [
+   "民法商法/物权法(2007-03-16).md"
+  ],
+  "total_articles": 247,
+  "article_count": 247,
+  "citations": 23,
+  "valid": 16,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国土地管理法": {
+  "found": true,
+  "matched_name": "土地管理法",
+  "paths": [
+   "行政法/土地管理法(2019-08-26).md"
+  ],
+  "total_articles": 87,
+  "article_count": 87,
+  "citations": 22,
+  "valid": 10,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "税收征管法": {
+  "found": true,
+  "matched_name": "税收征收管理法",
+  "paths": [
+   "经济法/税收征收管理法(2015-04-24).md"
+  ],
+  "total_articles": 94,
+  "article_count": 94,
+  "citations": 22,
+  "valid": 6,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "合同编通则解释": {
+  "found": true,
+  "matched_name": "最高人民法院关于适用《民法典》合同编通则若干问题的解释",
+  "paths": [
+   "司法解释/最高人民法院关于适用《民法典》合同编通则若干问题的解释(2023-12-04).md"
+  ],
+  "total_articles": 69,
+  "article_count": 69,
+  "citations": 21,
+  "valid": 11,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国专利法": {
+  "found": true,
+  "matched_name": "专利法",
+  "paths": [
+   "民法商法/专利法(2020-10-17).md"
+  ],
+  "total_articles": 82,
+  "article_count": 82,
+  "citations": 20,
+  "valid": 12,
+  "invalid": 0,
+  "invalid_list": []
+ },
+ "中华人民共和国劳动法": {
+  "found": true,
+  "matched_name": "劳动法",
+  "paths": [
+   "社会法/劳动法(2018-12-29).md"
+  ],
+  "total_articles": 107,
+  "article_count": 107,
+  "citations": 19,
+  "valid": 11,
+  "invalid": 0,
+  "invalid_list": []
+ }
+}
